@@ -395,7 +395,8 @@ td { border-bottom: 1px solid #e6e6e6; padding: 2.5mm 3mm 2.5mm 0; vertical-alig
     <div class="page-header"><div>LangateCollab</div><div>Kapitel 6 &mdash; Projekt, gäster och säkerhet</div></div>
     <div class="page-content" style="padding-top:0">
 <h2 id="sek-6-2">6.2 Bjud in gäster</h2>
-<ol class="step-list"><li>Öppna <strong>kugghjulet &rarr; Delning</strong>.</li><li>Ange gästens e-postadress och välj projekt.</li><li>Gästen får en inbjudan från Microsoft och kan logga in direkt &ndash; ingen licens krävs.</li></ol>
+<ol class="step-list"><li>Öppna <strong>kugghjulet &rarr; Delning</strong>.</li><li>Ange gästens e-postadress och välj projekt.</li><li>Gästen får ett inbjudningsmejl från Microsoft &ndash; ingen licens krävs.</li><li>Gästen öppnar mejlet och väljer <strong>Acceptera inbjudan</strong>. Först därefter går det att logga in.</li></ol>
+<div class="note-box"><strong>Viktigt:</strong> En gäst som inte har accepterat inbjudan stoppas vid inloggningen med felet AADSTS50105, även om gästen har behörighet. Hittar gästen inte mejlet? Välj <strong>Resend invite</strong> på gästens rad.</div>
 <img class="screenshot" src="img/13-delning.png" style="max-height:60mm;max-width:100%" alt="Fliken Delning">
 <h2 id="sek-6-3">6.3 Så skyddas gästerna och era data</h2>
 <table><tr><th>Skydd</th><th>Vad det betyder</th></tr>
@@ -405,13 +406,13 @@ td { border-bottom: 1px solid #e6e6e6; padding: 2.5mm 3mm 2.5mm 0; vertical-alig
 <tr><td>Inga behörigheter</td><td>Inga Azure-inloggningar eller hemligheter når en gästsession</td></tr>
 <tr><td>Begränsat nät</td><td>Servern når bara Azure OpenAI; allt annat utgående är stängt</td></tr>
 <tr><td>Loggning</td><td>Varje verktygsanrop loggas</td></tr></table>
-<div class="note-box"><strong>AI-modellen:</strong> LangateCollab använder en snabb GPT-modell i Azure OpenAI. Data stannar i Langates Azure-miljö.</div>
     </div>
     <div class="page-footer"><div>LangateCollab</div><div>langate.se &nbsp;&middot;&nbsp; 18</div></div>
 </div>
 <div class="page">
     <div class="page-header"><div>LangateCollab</div><div>Kapitel 6 &mdash; Projekt, gäster och säkerhet</div></div>
     <div class="page-content" style="padding-top:0">
+<div class="note-box"><strong>AI-modellen:</strong> LangateCollab använder en snabb GPT-modell i Azure OpenAI. Data stannar i Langates Azure-miljö.</div>
 <h2 id="sek-6-4">6.4 Vanliga frågor</h2>
 <p><strong>Varför tar första inloggningen 20 sekunder?</strong> Servern startas när den behövs och stängs när den inte används &ndash; det håller kostnaden nere.</p>
 <p><strong>Kan en gäst se våra lösenord?</strong> Nej. Hemligheters värden når aldrig en gäst.</p>
@@ -471,7 +472,6 @@ td { border-bottom: 1px solid #e6e6e6; padding: 2.5mm 3mm 2.5mm 0; vertical-alig
     <div class="page-content" style="padding-top:0">
 <h1 id="ch8"><span class="chapter-num">Kapitel 8</span>Om något inte fungerar</h1>
 <p>De flesta problem löser sig med ett klick. Hitta det ni ser i vänstra kolumnen och gör det som står längst till höger.</p>
-<svg viewBox="0 0 640 100" width="100%" style="height:26mm;max-height:26mm" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial" font-size="13"><defs><marker id="t" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs><rect x="10" y="25" width="140" height="56" rx="8" fill="#b45309"/><text x="80" y="50" text-anchor="middle" fill="#fff">Något ser</text><text x="80" y="66" text-anchor="middle" fill="#fff">fel ut</text><rect x="250" y="25" width="140" height="56" rx="8" fill="#6d28d9"/><text x="320" y="50" text-anchor="middle" fill="#fff">Leta upp det</text><text x="320" y="66" text-anchor="middle" fill="#fff">i tabellen</text><rect x="490" y="25" width="140" height="56" rx="8" fill="#15803d"/><text x="560" y="50" text-anchor="middle" fill="#fff">Gör åtgärden,</text><text x="560" y="66" text-anchor="middle" fill="#fff">fortsätt arbeta</text><line x1="150" y1="53" x2="248" y2="53" stroke="#555" stroke-width="2" marker-end="url(#t)"/><line x1="390" y1="53" x2="488" y2="53" stroke="#555" stroke-width="2" marker-end="url(#t)"/></svg>
 <table><tr><th>Ni ser</th><th>Orsak</th><th>Gör så här</th></tr>
 <tr><td>&rdquo;Startar din arbetsyta&rdquo;</td><td>Servern var avstängd och startar (se 2.2)</td><td>Vänta en eller ett par minuter, sidan öppnas av sig själv</td></tr>
 <tr><td>Arbetsytan slutar svara efter en paus</td><td>Servern stängs av när ingen använt den på fem minuter (se 2.4)</td><td>Ladda om sidan, servern startar igen och chattarna finns kvar</td></tr>
@@ -479,6 +479,7 @@ td { border-bottom: 1px solid #e6e6e6; padding: 2.5mm 3mm 2.5mm 0; vertical-alig
 <tr><td>AI:n frågar i stället för att göra</td><td>Uppdraget kan tolkas på flera sätt</td><td>Välj ett av alternativen i frågan, eller skriv mer exakt vad ni vill ha (se 3.4)</td></tr>
 <tr><td>Diktering eller inspelning hör inte rösten</td><td>Webbläsaren saknar mikrofonbehörighet, eller mobilen tar fel ljudkälla</td><td>Tillåt mikrofonen i webbläsaren, använd gärna en dator med headset (se 3.3, 7.4)</td></tr>
 <tr><td>En inloggning i fjärrwebbläsaren gäller inte längre</td><td>Webbplatsen har loggat ut den sparade sessionen</td><td>Logga in igen i fjärrwebbläsaren, hemligheten uppdateras (se 5.2)</td></tr>
+<tr><td>En gäst får felet AADSTS50105 vid inloggning</td><td>Gästen har inte accepterat inbjudan från Microsoft</td><td>Gästen öppnar inbjudningsmejlet och väljer Acceptera inbjudan, eller så skickar ni inbjudan igen (se 6.2)</td></tr>
 <tr><td>En gäst kan inte köra något eller se en hemlighet</td><td>Gäster kör aldrig skript och ser aldrig hemliga värden</td><td>Det är avsiktligt, låt en ägare göra steget (se 6.3)</td></tr>
 <tr><td>Text i en delad fil är maskerad</td><td>Kontrollen före delning hittade något som liknar en hemlighet</td><td>Lägg värdet som delad hemlighet i stället för i filen (se 4.4)</td></tr></table>
 <div class="note-box"><strong>Fortfarande fast?</strong> Kontakta Langate via langate.se och beskriv vad ni gjorde, vad ni såg och i vilket projekt.</div>
