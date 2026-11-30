@@ -309,3 +309,12 @@ body.is-project main { padding-top: 52px; padding-bottom: 80px; }
 	.project-card h2,
 	.project-card h3 { font-size: 20px; }
 }
+
+/* Back link to the overview (added by githubpage.js on project pages) */
+.back-link {
+	position: absolute; top: 18px; left: 24px; z-index: 2;
+	display: inline-block; padding: 7px 14px; border-radius: 999px;
+	background: rgba(255,255,255,.16); color: #fff; font-size: 14px; font-weight: 600;
+	text-decoration: none; border: 1px solid rgba(255,255,255,.35);
+}
+.back-link:hover, .back-link:focus-visible { background: rgba(255,255,255,.28); }

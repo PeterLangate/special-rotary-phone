@@ -61,7 +61,20 @@
 		});
 	}
 
+	// Back link to the overview on every project page (hero top left).
+	function addBackLink() {
+		if (!document.body.classList.contains('is-project')) return;
+		const hero = document.querySelector('.hero');
+		if (!hero || hero.querySelector('.back-link')) return;
+		const a = document.createElement('a');
+		a.className = 'back-link';
+		a.href = '../';
+		a.innerHTML = '&larr; ' + (document.documentElement.lang === 'en' ? 'All projects' : 'Alla projekt');
+		hero.insertBefore(a, hero.firstChild);
+	}
+
 	document.addEventListener('DOMContentLoaded', function () {
+		addBackLink();
 		hookThumbFallback();
 		if (document.body.classList.contains('is-root')) loadRootMeta();
 		else loadProjectMeta();
