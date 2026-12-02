@@ -1,17 +1,20 @@
 {
-  "syncedAt": "2026-11-26T13:32:03Z",
   "files": {
     "AIForceBI-Introduktion.mp4": {
-      "updated": "2026-11-26"
-    },
-    "index.html": {
       "updated": "2026-11-26"
     },
     "AIForceBI.html": {
       "updated": "2026-11-26"
     },
+    "index.html": {
+      "updated": "2026-12-02"
+    },
+    "AIForceBI-presentation.html": {
+      "updated": "2026-12-02"
+    },
     "AIForceBI-Introduktion.vtt": {
       "updated": "2026-11-26"
     }
-  }
+  },
+  "syncedAt": "2026-12-02T09:20:05Z"
 }
