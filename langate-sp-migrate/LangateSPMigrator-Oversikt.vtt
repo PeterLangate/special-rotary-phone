@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.240
+Hej, jag heter Peter Kalmström, från Langate!
+
+2
+00:00:03.240 --> 00:00:13.960
+I den här demonstrationen visar jag Langate SP Migrator, vår lösning för att flytta filresurser och SharePoint-servergrupper till SharePoint utan överraskningar.
+
+3
+00:00:13.960 --> 00:00:22.140
+Migreringar misslyckas när man kopierar blint: djupa mappar slår i gränsen på fyrahundra tecken, gamla Office-filer slutar fungera och behörigheter försvinner.
+
+4
+00:00:22.140 --> 00:00:26.980
+Om en stor kopiering avbryts halvvägs får du ofta börja om från början.
+
+5
+00:00:26.980 --> 00:00:39.130
+Langate SP Migrator delar upp planering, säkerhetskopiering, testkörning, återställning och slutlig överflyttning i steg som går att kontrollera, styrda av en enda återanvändbar plan.
+
+6
+00:00:40.370 --> 00:00:45.710
+Du kan köra Langate SP Migrator på två sätt, med exakt samma planeringsskärmar.
+
+7
+00:00:45.710 --> 00:01:01.630
+PowerShell-utgåvan är ett enda signerat skript för filresurser och SharePoint 2013 till Online, till SharePoint Online eller Server, utan att Access eller Office behöver vara installerat.
+
+8
+00:01:01.630 --> 00:01:10.010
+För filresurser på flera terabyte som ska till SharePoint Online körs Azure-utgåvan som en Managed App i din egen prenumeration.
+
+9
+00:01:10.010 --> 00:01:15.950
+I båda utgåvorna stannar dina data i din egen miljö, och ingenting skickas någonsin till oss.
+
+10
+00:01:17.156 --> 00:01:22.416
+Här är konsolen för en filserver på två komma sju terabyte med tretton mappar.
+
+11
+00:01:22.416 --> 00:01:29.736
+Under Källa är mappstorlekar, antal filer och NTFS-ägare låsta till de säkra siffrorna från skanningen.
+
+12
+00:01:29.736 --> 00:01:37.656
+Jag avmarkerar gamla arkiv, skannerkataloger och användarmappar för att spara uppladdningstid, lagringsutrymme och manuell städning.
+
+13
+00:01:37.656 --> 00:01:39.386
+Sedan klickar jag på Nästa.
+
+14
+00:01:40.636 --> 00:01:47.396
+I Azure-utgåvan kontrollerar förskanningen de valda mapparna innan något laddas upp, och sammanfattar varje hinder.
+
+15
+00:01:47.396 --> 00:01:56.076
+Av en komma sex miljoner filer behöver tusen tvåhundrafyra åtgärdas, och tre är större än vad SharePoint tillåter.
+
+16
+00:01:56.076 --> 00:02:04.316
+Jag öppnar Ogiltiga tecken i namn för att godkänna den automatiska rättningen, skriva ett eget namn eller hoppa över rader.
+
+17
+00:02:04.316 --> 00:02:05.716
+Sedan klickar jag på Nästa.
+
+18
+00:02:06.841 --> 00:02:13.601
+Att tömma en hel filserver i ett enda bibliotek ger behörighetshuvudvärk och slår direkt i gränserna för vyer.
+
+19
+00:02:13.601 --> 00:02:20.861
+Under Mål får stora avdelningar som Projects, Engineering och HR var sin Ny webbplats.
+
+20
+00:02:20.861 --> 00:02:28.981
+Sales, Marketing och IT blir ett Nytt bibliotek på en gemensam företagswebbplats, medan Board blir en Mapp i bibliotek.
+
+21
+00:02:28.981 --> 00:02:32.651
+Jag klickar på Nästa för att se resultatet innan något ändras.
+
+22
+00:02:33.833 --> 00:02:42.953
+Under Resultat visar rutorna antal filer som migreras, uppladdningens storlek, det som lämnas kvar och kortade sökvägar.
+
+23
+00:02:42.953 --> 00:02:50.333
+Varje ny webbplats, nytt bibliotek och ny mapp har en grön prick, och den ursprungliga sökvägen syns när du pekar på den.
+
+24
+00:02:50.333 --> 00:02:55.953
+Till höger bekräftar Stannar på filresursen att inget viktigt har glömts bort.
+
+25
+00:02:57.204 --> 00:03:02.684
+Samma planering fungerar när källan är en SharePoint-servergrupp eller klient.
+
+26
+00:03:02.684 --> 00:03:13.324
+Langate SP Migrator hittar webbplatserna via SharePoint-sökningen och lämnar inbyggda sökcenter, appkataloger och Min webbplats-värdar avmarkerade.
+
+27
+00:03:13.324 --> 00:03:21.644
+I målträdet slår du ihop webbplatser eller flyttar enskilda bibliotek och mappar, och behåller kolumner, uppslag, offentliga vyer och versioner.
+
+28
+00:03:21.644 --> 00:03:28.654
+Längre till höger ställer du in versionshantering, godkännande och utcheckning per lista medan du migrerar.
+
+29
+00:03:29.894 --> 00:03:34.474
+Tillbaka i planen för filservern klickar jag på Nästa och öppnar Regler.
+
+30
+00:03:34.474 --> 00:03:44.074
+Langate SP Migrator behåller mappstrukturen, kortar långa sökvägar till en kolumn med källsökvägen och bevarar ursprungliga datum och författare.
+
+31
+00:03:44.074 --> 00:03:55.054
+När jag markerar Konvertera gamla Office-filer uppgraderas äldre Word-, Excel- och PowerPoint-filer med makron intakta, utan att Office eller LibreOffice är installerat.
+
+32
+00:03:55.054 --> 00:04:01.664
+Lösenordsskyddade, oläsbara eller krockande filer behåller sina original orörda och visas i rapporten.
+
+33
+00:04:01.664 --> 00:04:12.374
+Temporära filer hoppas över, av dubbletter behålls bara den nyaste kopian enligt SHA-256, och blockerade typer packas i zip. Sedan klickar jag på Nästa.
+
+34
+00:04:13.606 --> 00:04:21.666
+Under Behörigheter behåller det rekommenderade alternativet unika mappbehörigheter bara där de skiljer sig från överordnad nivå.
+
+35
+00:04:21.666 --> 00:04:28.536
+Jag öppnar Identiteter, där Entra Connect matchar användare och grupper i Active Directory automatiskt.
+
+36
+00:04:28.536 --> 00:04:37.136
+Tjugotre av tjugosju konton matchades automatiskt; lokala grupper mappar du manuellt och gamla konton tas bort på ett säkert sätt.
+
+37
+00:04:37.136 --> 00:04:39.436
+Jag klickar på Nästa och öppnar Schema.
+
+38
+00:04:41.046 --> 00:04:47.126
+Under Schema väljer du var den deduplicerade migreringskopian och återställningsarkivet ska sparas.
+
+39
+00:04:47.126 --> 00:05:00.116
+Spara den lokalt som en Access-katalog utan Microsoft Access, eller spegla den till Azure SQL och Storage med certifikatinloggning och helt utan lösenord.
+
+40
+00:05:00.116 --> 00:05:05.876
+Ett inbyggt skrivskydd håller källan skrivskyddad, och en testkörning kontrollerar varje sökväg först.
+
+41
+00:05:05.876 --> 00:05:14.146
+Varje uppladdad fil läses tillbaka och kontrolleras med SHA-256-kontrollsummor och kontroll av Office-paketen.
+
+42
+00:05:14.146 --> 00:05:20.346
+När jag markerar Nattliga uppdateringar körs ändringarna varje natt medan användarna fortsätter att arbeta.
+
+43
+00:05:20.346 --> 00:05:28.506
+I Azure-övervakningen görs nya försök automatiskt när SharePoint begränsar, och mellanlagringen skalar själv och tar bort färdiga delar direkt.
+
+44
+00:05:28.506 --> 00:05:37.766
+Säker spegling av borttagningar skyddar filer som redigerats i SharePoint, och konflikter listas under Behöver ditt beslut tills du klickar på Kör slutlig körning.
+
+45
+00:05:39.426 --> 00:05:47.706
+Med Langate SP Migrator planerar du visuellt, behåller en kontrollerad migreringskopia och flyttar till SharePoint med full kontroll.
+
+46
+00:05:47.706 --> 00:05:52.886
+Besök langate.se för att läsa mer om Langate SP Migrator.
+
+47
+00:05:52.886 --> 00:05:54.586
+Länken finns under videon.
+
+48
+00:05:54.586 --> 00:05:55.484
+Tack!
